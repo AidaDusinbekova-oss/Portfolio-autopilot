@@ -12,7 +12,7 @@ from calculations import (BENCHMARK, METRIC_HELP, build_portfolio, clean_tickers
                           tickers_from_text)
 from report import make_excel_report
 
-SAMPLE_FILE = os.path.join(os.path.dirname(__file__), "data", "my_stocks.xlsx")
+SAMPLE_FILE = os.path.join(os.path.dirname(__file__), "my_stocks.xlsx")
 DEFAULT_TICKERS = "AAPL, MSFT, NVDA, JPM, BRK.B, JNJ, XOM, PG, HD, NEE"
 COLORS = {"Tangency (Max Sharpe)": "#2a78d6", "Minimum Volatility": "#eb6834",
           "Equal Weight (1/N)": "#1baf7a", BENCHMARK: "#898781"}
