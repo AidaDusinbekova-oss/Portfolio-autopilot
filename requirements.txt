@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+openpyxl
+yfinance
+streamlit
+plotly
+pytest
